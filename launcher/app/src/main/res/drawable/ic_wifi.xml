@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="19dp" android:height="19dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Bold rounded 3-arc Wi-Fi icon -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M12,18.9c-0.8,0 -1.5,-0.3 -2.0,-0.85l-1.05,-1.05c1.65,-1.55 4.45,-1.55 6.1,0l-1.05,1.05C13.5,18.6 12.8,18.9 12,18.9zM5.6,13.6l1.85,1.85c2.5,-2.35 6.6,-2.35 9.1,0l1.85,-1.85C14.85,10.2 9.15,10.2 5.6,13.6zM1.8,9.8l1.85,1.85c4.6,-4.35 12.1,-4.35 16.7,0L22.2,9.8C16.55,4.45 7.45,4.45 1.8,9.8z" />
+</vector>

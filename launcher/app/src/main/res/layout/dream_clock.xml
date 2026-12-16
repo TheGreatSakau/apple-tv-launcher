@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Apple TV Depth Effect Clock Screensaver: Layer 1 = Wallpaper, Layer 2 = Giant Rounded Clock, Layer 3 = Foreground Cutout -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF000000">
+
+    <!-- Layer 1: Full-screen Apple TV wallpaper (or ambient glow when no wallpaper) -->
+    <ImageView
+        android:id="@+id/dreamAmbient"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no" />
+
+    <!-- Layer 2: Giant rounded-numeral clock tucked cleanly behind foreground horizon/peaks/skyline -->
+    <LinearLayout
+        android:id="@+id/dreamContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:baselineAligned="true">
+
+            <TextClock
+                android:id="@+id/dreamClock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:format12Hour="h:mm"
+                android:format24Hour="HH:mm"
+                android:textColor="#D8F2FAFF"
+                android:textSize="240sp"
+                android:fontFamily="@font/clock_rounded"
+                android:letterSpacing="-0.03"
+                android:shadowColor="#22000000"
+                android:shadowDx="0"
+                android:shadowDy="3"
+                android:shadowRadius="10"
+                android:includeFontPadding="false" />
+
+            <TextClock
+                android:id="@+id/dreamAmpm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:format12Hour="a"
+                android:format24Hour=""
+                android:textColor="#99FFFFFF"
+                android:textSize="24sp"
+                android:fontFamily="@font/clock_rounded"
+                android:letterSpacing="0.06"
+                android:textAllCaps="true"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <TextClock
+            android:id="@+id/dreamDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:format12Hour="@string/date_format"
+            android:format24Hour="@string/date_format"
+            android:textColor="#99FFFFFF"
+            android:textSize="18sp"
+            android:fontFamily="@string/font_regular"
+            android:letterSpacing="0.14"
+            android:textAllCaps="true"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Layer 3: Foreground depth cutout PNG (mountains / skyscrapers / trees drawn OVER the clock!) -->
+    <ImageView
+        android:id="@+id/dreamForeground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        android:importantForAccessibility="no" />
+</FrameLayout>

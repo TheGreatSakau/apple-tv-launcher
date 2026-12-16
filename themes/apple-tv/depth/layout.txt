@@ -1,0 +1,16 @@
+# <wallpaper_filename>	<depth_png>	<clock_center_y_ratio>
+010_greenland.jpg	depth_010_greenland.png	0.320
+025_dubai.jpg	depth_025_dubai.png	0.360
+034_los_angeles.jpg	depth_034_los_angeles.png	0.370
+036_hawaii.jpg	depth_036_hawaii.png	0.330
+047_dubai.jpg	depth_047_dubai.png	0.490
+051_liwa.jpg	depth_051_liwa.png	0.450
+052_hong_kong.jpg	depth_052_hong_kong.png	0.340
+056_san_francisco.jpg	depth_056_san_francisco.png	0.370
+061_london.jpg	depth_061_london.png	0.380
+064_new_york.jpg	depth_064_new_york.png	0.460
+068_london.jpg	depth_068_london.png	0.350
+095_patagonia.jpg	depth_095_patagonia.png	0.370
+098_patagonia.jpg	depth_098_patagonia.png	0.300
+101_yosemite.jpg	depth_101_yosemite.png	0.300
+105_yosemite.jpg	depth_105_yosemite.png	0.290

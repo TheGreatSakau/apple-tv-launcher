@@ -1,0 +1,135 @@
+# Official Apple TV Aerial location captions
+001_seals.jpg	Cape Fur Seals off the coast of Cape Peninsula, South Africa
+002_southern_california_to_baja.jpg	Over the Pacific Ocean heading toward the United States
+003_greenland.jpg	The Ilulissat Icefjord off the coast of Greenland
+004_korea_and_japan_night.jpg	Moving southeast over Siberia and Mongolia
+005_palau_jellies.jpg	Golden Jellyfish in the waters of Palau
+006_los_angeles.jpg	Over Santa Monica State Beach near Los Angeles
+007_london.jpg	Passing over the grounds of Buckingham Palace, London
+008_africa_night.jpg	Traveling northeast over the Sahara at night
+009_china.jpg	Passing over the Longji rice terraces in Guangxi Province, China
+010_greenland.jpg	Traveling along the Nuussuaq Peninsula in Greenland
+011_palau_coral.jpg	Coral reef near Palau
+012_los_angeles.jpg	Following Interstate 110 north through Los Angeles
+013_sahara_and_italy.jpg	Over western Africa moving toward the Sahara
+014_los_angeles.jpg	Passing Downtown Los Angeles
+015_kelp.jpg	Drifting through a kelp forest near Cape Peninsula, South Africa
+016_new_york.jpg	Heading down 7th Avenue toward Times Square, New York
+017_italy_to_asia.jpg	Over Tunisia heading toward Italy
+018_los_angeles.jpg	The Hollywood Sign in Los Angeles
+019_caribbean.jpg	Over the Pacific Ocean moving toward Central America
+020_san_francisco.jpg	Approaching the Golden Gate Bridge from San Francisco
+021_barracuda.jpg	A school of Chevron Barracuda
+in the waters near Borneo
+022_china.jpg	Exploring Wulingyuan National Park in China
+023_north_america_aurora.jpg	Over the Pacific Ocean moving toward Baja California
+024_los_angeles.jpg	Flying over Los Angeles International Airport
+025_dubai.jpg	Approaching Burj Khalifa in Downtown Dubai, United Arab Emirates
+026_west_africa_to_the_alps.jpg	The Canary Islands, Atlantic Ocean, and coast of Africa
+027_iran_and_afghanistan.jpg	The reflection of the sun along the coast of Iran
+028_palau_jellies.jpg	Golden Jellyfish in the waters of Palau
+029_caribbean_day.jpg	Heading southeast over the Great Plains of the United States
+030_hawaii.jpg	Following the Kohala coastline on the island of Hawai‘i
+031_greenland.jpg	The Ilulissat Icefjord off the coast of Greenland
+032_california_to_vegas.jpg	Over the Pacific Ocean moving toward the California coast
+033_new_york.jpg	Over Central Park traveling toward Midtown Manhattan in New York
+034_los_angeles.jpg	Griffith Observatory and the Hollywood Hills in Los Angeles
+035_london.jpg	Approaching Tower Bridge on the River Thames, London
+036_hawaii.jpg	Above the Pu‘u O ‘Umi Natural Area Reserve, on the island of Hawai‘i
+037_caribbean.jpg	Traveling over the Pacific Ocean toward Central America
+038_ireland_to_asia.jpg	Over the North Atlantic approaching Ireland and Great Britain
+039_dubai.jpg	Traveling along Sheikh Zayed Road in Dubai, United Arab Emirates
+040_china.jpg	The Mutianyu section of the Great Wall in Huairou District, China
+041_palau_jellies.jpg	Golden Jellyfish in the waters of Palau
+042_hong_kong.jpg	Over Victoria Harbour heading toward Central Hong Kong
+043_hawaii.jpg	The Waimanu Valley in the Kohala Forest Reserve on the island of Hawai‘i
+044_china.jpg	Over central Asia traveling toward coastal China
+045_san_francisco.jpg	Approaching the Bay Bridge and downtown San Francisco
+046_nile_delta.jpg	Traveling over Western Europe with Great Britain and Ireland in the distance
+047_dubai.jpg	Approaching Downtown Dubai in the United Arab Emirates
+048_china.jpg	Traveling through Wulingyuan National Park in China
+049_sea_stars.jpg	Horned Sea Stars on the
+ocean floor near Borneo
+050_new_zealand.jpg	Crossing from night to day over the South Pacific Ocean
+051_liwa.jpg	Flying over Liwa Oasis in the United Arab Emirates
+052_hong_kong.jpg	Flying over Victoria Peak in Hong Kong
+053_south_africa_to_north_asia.jpg	Traveling northeast over the Ethiopian Highlands
+054_bumpheads.jpg	Bumphead Parrotfish over the
+coral reefs off Borneo
+055_atlantic_ocean_to_spain_and_france.jpg	Over the North Atlantic Ocean heading toward Portugal
+056_san_francisco.jpg	San Francisco Bay and the Golden Gate Bridge
+057_dubai.jpg	Flying over Dubai Marina in the United Arab Emirates
+058_jacks.jpg	A school of Bigeye Jacks
+off the coast of Borneo
+059_new_york.jpg	Approaching Lower Manhattan from New York Harbor
+060_antarctica.jpg	Aurora Australis over Antarctica
+061_london.jpg	Approaching Tower Bridge on the River Thames, London
+062_san_francisco.jpg	Over the San Francisco Bay moving toward the Embarcadero
+063_africa_and_the_middle_east.jpg	Over the Horn of Africa traveling toward the Gulf of Aden
+064_new_york.jpg	Over the Upper East Side and Central Park in New York
+065_china.jpg	The Mutianyu section of the Great Wall in Huairou District, China
+066_san_francisco.jpg	Over the Marin Headlands looking toward the Golden Gate Bridge
+067_new_york_night.jpg	Over the Pacific Ocean heading toward Mexico
+068_london.jpg	Approaching Tower Bridge on the River Thames, London
+069_hawaii.jpg	Above the Pu‘u O ‘Umi Natural Area Reserve, on the island of Hawai‘i
+070_hong_kong.jpg	Over Wan Chai approaching Central Hong Kong
+071_dubai.jpg	Flying along Dubai Marina in the United Arab Emirates
+072_san_francisco.jpg	Over San Francisco Bay moving toward the Embarcadero
+073_hawaii.jpg	Flying over Laupāhoehoe Nui in the Kohala Forest Reserve on the island of Hawai‘i
+074_hong_kong.jpg	Over Victoria Harbour facing Hong Kong Island
+075_san_francisco.jpg	Over Fisherman’s Wharf heading toward downtown San Francisco
+076_liwa.jpg	Flying over Liwa Oasis in the United Arab Emirates
+077_australia.jpg	Over the Indian Ocean heading toward Perth, Australia
+078_china.jpg	The Mutianyu section of the Great Wall in Huairou District, China
+079_humpback_whale.jpg	A Humpback Whale off of French Polynesia
+080_california_dolphins.jpg	Short-beaked Common Dolphins off the California coast, United States
+081_tahiti_waves.jpg	Waves breaking on the shores of Tahiti
+082_tahiti_waves.jpg	Waves breaking on the shores of Tahiti
+083_red_sea_coral.jpg	Coral reef in the Red Sea near Egypt
+084_cownose_rays.jpg	Golden Cownose Rays off the
+coast of Mexico
+085_california_kelp_forest.jpg	Moving through a kelp forest off of the California coast, United States
+086_alaskan_jellies.jpg	Drifting over Moon Jellyfish near the coast of Alaska, United States
+087_gray_reef_sharks.jpg	Gray Reef Sharks swimming near French Polynesia
+088_costa_rica_dolphins.jpg	Spinner Dolphins in the waters off
+of Costa Rica
+089_alaskan_jellies.jpg	Moon Jellyfish near the coast of Alaska, United States
+090_grand_canyon.jpg	Following the Colorado River through the Grand Canyon in the United States
+091_grand_canyon.jpg	Flying over the Burnt Canyon area of the Grand Canyon, United States
+092_grand_canyon.jpg	Traveling over the Grand Canyon
+in the United States
+093_grand_canyon.jpg	Traveling through the Grand Canyon
+in the United States
+094_grand_canyon.jpg	Traveling along the Colorado River
+in the Grand Canyon, United States
+095_patagonia.jpg	Moving along Cuernos del Paine in
+Torres del Paine National Park, Chile
+096_patagonia.jpg	Traveling along Lago Nordenskjöld in
+Torres del Paine National Park, Chile
+097_patagonia.jpg	Over Lago Nordenskjöld in
+Torres del Paine National Park, Chile
+098_patagonia.jpg	Traveling over Torres del Paine
+National Park in Chile
+099_yosemite.jpg	Half Dome in Yosemite National Park, United States
+100_yosemite.jpg	Over Yosemite National Park
+in the United States
+101_yosemite.jpg	Over Yosemite National Park
+in the United States
+102_yosemite.jpg	Over Yosemite National Park, United States
+103_yosemite.jpg	Traveling toward Bridalveil Fall and
+El Capitan in Yosemite National Park
+104_yosemite.jpg	Passing over Tuolumne Meadows in
+Yosemite National Park, United States
+105_yosemite.jpg	Traveling toward Matthes Crest in
+Yosemite National Park, United States
+106_iceland.jpg	Traveling over Tungnaá in the Icelandic highlands
+107_scotland.jpg	Traveling along the coast of the
+Isle of Skye, Scotland
+108_iceland.jpg	Following the Jökulgilskvísl river in Landmannalaugar, Iceland
+109_iceland.jpg	Traveling over Landmannalaugar in Iceland
+110_iceland.jpg	Traveling through Jökulgil in Landmannalaugar, Iceland
+111_iceland.jpg	Flying over Langisjór in Iceland
+112_scotland.jpg	Loch Moidart on the west coast of Scotland
+113_scotland.jpg	Over Loch Moidart on the
+west coast of Scotland
+114_iceland.jpg	Moving toward Mýrdalsjökull glacier in Iceland
