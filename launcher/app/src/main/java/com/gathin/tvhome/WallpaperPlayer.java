@@ -110,6 +110,13 @@ final class WallpaperPlayer {
             root.addView(blurImage, 1, new FrameLayout.LayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
             showFirst();
+        } else if (config.wallpaperEnabled) {
+            // Standalone APK fallback: load bundled Apple TV Golden Gate Bridge aerial so frosted glass & blur work out of the box!
+            root.addView(image, 0, new FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+            root.addView(blurImage, 1, new FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+            showBundledDefault(context);
         }
     }
 
@@ -118,6 +125,28 @@ final class WallpaperPlayer {
      * Home's first frame already has it instead of drawing the plain colour and the picture popping in later.
      * Only the later changes of a rotation decode in the background.
      */
+    private void showBundledDefault(Context context) {
+        try (java.io.InputStream is = context.getResources().openRawResource(R.raw.default_aerial)) {
+            BitmapFactory.Options options = new BitmapFactory.Options();
+            options.inPreferredConfig = bitmapConfig;
+            options.inMutable = dimColor != 0;
+            Bitmap decoded = BitmapFactory.decodeStream(is, null, options);
+            if (decoded == null) return;
+            pendingBackdrop = makeBlurredBackdrop(decoded);
+            pendingScreenBlur = makeScreenBlur(decoded);
+            if (dimColor != 0) new Canvas(decoded).drawColor(dimColor);
+            Bitmap gpu = decoded.copy(Bitmap.Config.HARDWARE, false);
+            if (gpu != null) {
+                decoded.recycle();
+                show(gpu);
+            } else {
+                show(decoded);
+            }
+            displayed = "default_aerial.jpg";
+        } catch (Exception | OutOfMemoryError ignored) {
+        }
+    }
+
     private void showFirst() {
         String previous = preferences.getString("image", "");
         List<File> playable = playable();

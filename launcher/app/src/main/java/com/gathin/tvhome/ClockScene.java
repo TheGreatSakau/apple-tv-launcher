@@ -81,7 +81,7 @@ final class ClockScene {
     private final Runnable tick = new Runnable() {
         @Override
         public void run() {
-            if (wallpaperFile == null) moveClock();
+            if (wallpaperFile == null && !wallpaperShown) moveClock();
             shiftGlow();
             advanceWallpaper();
             handler.postDelayed(this, MOVE_MS);
@@ -112,6 +112,37 @@ final class ClockScene {
         handler.removeCallbacks(tick);
         handler.postDelayed(tick, MOVE_MS);
         if (wallpaperFile != null && !wallpaperShown) loadWallpaper();
+        else if (wallpaperFile == null && !wallpaperShown && wallpaperRes != null) loadBundledDefault();
+    }
+
+    private void loadBundledDefault() {
+        Resources res = wallpaperRes;
+        int generation = ++wallpaperGeneration;
+        new Thread(() -> {
+            Bitmap bg = null;
+            try (java.io.InputStream is = res.openRawResource(R.raw.default_aerial)) {
+                bg = BitmapFactory.decodeStream(is);
+            } catch (Exception | OutOfMemoryError ignored) {}
+            if (bg == null) return;
+            Bitmap finalBg = bg;
+            handler.post(() -> {
+                if (generation != wallpaperGeneration) {
+                    finalBg.recycle();
+                    return;
+                }
+                wallpaperShown = true;
+                activeDepth = null;
+                ambient.setBackground(null);
+                ambient.setImageBitmap(finalBg);
+                if (foreground != null) foreground.setVisibility(View.GONE);
+                if (ampmView != null) ampmView.setVisibility(View.GONE);
+                if (dateView != null) dateView.setVisibility(View.GONE);
+                placeClock();
+                Bitmap oldBg = currentBgBmp;
+                currentBgBmp = finalBg;
+                if (oldBg != null && oldBg != finalBg) handler.postDelayed(oldBg::recycle, 400);
+            });
+        }, "clock-default-wallpaper").start();
     }
 
     void stop() {
@@ -311,7 +342,7 @@ final class ClockScene {
 
         int cw = content.getWidth();
         int ch = content.getHeight();
-        if (activeDepth != null || wallpaperFile != null) {
+        if (activeDepth != null || wallpaperFile != null || wallpaperShown) {
             // Compensate Quicksand TextClock's ~2.7% top metric offset so non-depth clocks sit dead-center (50.0%)
             // and depth-enabled clocks align to the exact audited <=20% / sparse-spread overlap target.
             float yCenterRatio = activeDepth != null ? Math.max(0.22f, activeDepth.centerYRatio - 0.027f) : 0.473f;
