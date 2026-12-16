@@ -3,8 +3,9 @@ import cv2
 import numpy as np
 import onnxruntime as ort
 
-MODEL_PATH = r"C:\Users\2025\.gemini\antigravity\brain\3dd62e66-141e-4f51-896a-7fc672f7d848\scratch\depth_v2_small.onnx"
-THEME_DIR = r"C:\Users\2025\Desktop\cleanyourtv\themes\apple-tv"
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MODEL_PATH = os.environ.get("DEPTH_MODEL_PATH", os.path.join(REPO_ROOT, "work", "depth_v2_small.onnx"))
+THEME_DIR = os.path.join(REPO_ROOT, "themes", "apple-tv")
 WALL_DIR = os.path.join(THEME_DIR, "wallpapers")
 DEPTH_DIR = os.path.join(THEME_DIR, "depth")
 

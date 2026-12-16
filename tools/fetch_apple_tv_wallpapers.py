@@ -9,7 +9,8 @@ import subprocess
 import tarfile
 import urllib.request
 
-OUT_DIR = r"C:\Users\2025\Desktop\cleanyourtv\themes\apple-tv"
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT_DIR = os.path.join(REPO_ROOT, "themes", "apple-tv")
 WALL_DIR = os.path.join(OUT_DIR, "wallpapers")
 FEED_URL = "https://sylvan.apple.com/Aerials/resources-16.tar"
 
